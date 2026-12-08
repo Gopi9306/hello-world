@@ -4,6 +4,7 @@ dist/
 .impeccable/review/
 .impeccable/config.local.json
 *.local
+*.tsbuildinfo
 .DS_Store
 
 .agents/
